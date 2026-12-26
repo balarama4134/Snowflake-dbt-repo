@@ -1,1 +1,0 @@
-select * from {{source("Guru_project", "raw_payments")}}

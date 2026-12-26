@@ -1,1 +1,0 @@
-select * from DB_ECOMM.SCH_ECOMM.Users where COUNTRY= 'India'
